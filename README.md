@@ -2,9 +2,10 @@
 
 <img src="assets/hero.png" width="100%" alt="AN JIYOUNG — 영화 한 편이, 하나의 콘텐츠 시리즈가 되기까지">
 
-<a href="https://github.com/ajyoung0317-yy/portfolio"><img src="assets/now-showing.png" width="100%" alt="NOW SHOWING · 상영 중인 작품 6편"></a>
+<a href="https://github.com/ajyoung0317-yy/portfolio"><img src="assets/now-showing.png" width="100%" alt="NOW SHOWING · 상영 중인 작품 7편, 최신작 07 원시트"></a>
 
 <sub>
+<b>NEW ▶ <a href="https://github.com/ajyoung0317-yy/portfolio/tree/main/07_onesheet">07 원시트: 개봉 마케팅 에이전트</a></b><br>
 ▶ <a href="https://github.com/ajyoung0317-yy/portfolio/tree/main/01_netflix-blog-automation">01 넷플릭스 블로그 자동화</a> &nbsp;·&nbsp;
 <a href="https://github.com/ajyoung0317-yy/portfolio/tree/main/02_film-festival-newcomer-proposal">02 영화제 입문자 기획안</a> &nbsp;·&nbsp;
 <a href="https://github.com/ajyoung0317-yy/portfolio/tree/main/03_zeroid-musinsa-proposal">03 제로이드 × 무신사</a><br>
